@@ -157,11 +157,11 @@ Career guidance platform helping students discover
 
 <p align="left">
 
-<a href="https://www.linkedin.com/in/syrigapu-sumanth-8a2a072b6/">
+<a href="https://www.linkedin.com/in/sajjala-s-t-k-4aba702b6/">
 <img src="https://skillicons.dev/icons?i=linkedin" />
 </a>
 
-<a href="https://github.com/Sumanth4411">
+<a href="https://github.com/STKR123">
 <img src="https://skillicons.dev/icons?i=github" />
 </a>
 
