@@ -1,6 +1,6 @@
 <h1 align="center">Hi 👋, I'm S.Tharun Kumar Reddy</h1>
 
-<img src="file_000000003ac0722fae2805bda0902464.png" width="220"/> 
+<img src="https://github.com/STKR123/Tharun99/blob/main/PHOTO%202.png?raw=true" width="220"/> 
 
 <h3 align="center">Computer Science (AI & ML) Undergraduate | Full Stack Developer | AI Enthusiast</h3>
 
