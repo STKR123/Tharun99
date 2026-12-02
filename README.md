@@ -6,7 +6,7 @@
 </h3>
 
 <p align="center">
-  <img src="https://github.com/STKR123/Tharun99/blob/main/PHOTO%202.png?raw=true" width="180" alt="Tharun Profile Photo"/>
+  <img src="https://github.com/STKR123/Tharun99/blob/main/PHOTO.jpeg" width="180" alt="Tharun Profile Photo"/>
 </p>
 
 <p align="center">
