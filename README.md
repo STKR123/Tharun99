@@ -1,194 +1,197 @@
-<h1 align="center">Hi 👋, I'm S.Tharun Kumar Reddy</h1>
 
-<img src="https://github.com/STKR123/Tharun99/blob/main/PHOTO%202.png?raw=true" width="220"/> 
+<h1 align="center">Hi 👋, I'm S. Tharun Kumar Reddy</h1>
 
-<h3 align="center">Computer Science (AI & ML) Undergraduate | Full Stack Developer | AI Enthusiast</h3>
+<h3 align="center">
+  Computer Science Engineering (AI & ML) Undergraduate | Python Developer | AI/ML Enthusiast
+</h3>
 
 <p align="center">
-  <img src="https://readme-typing-svg.herokuapp.com?font=Poppins&size=24&pause=1000&color=0A66C2&center=true&vCenter=true&width=600&lines=AI+%26+ML+Student;Full+Stack+Developer;Python+Programmer;Open+Source+Learner;Building+Real+World+Projects" />
+  <img src="https://github.com/STKR123/Tharun99/blob/main/PHOTO%202.png?raw=true" width="180" alt="Tharun Profile Photo"/>
+</p>
+
+<p align="center">
+  <img src="https://readme-typing-svg.herokuapp.com?font=Poppins&size=22&pause=1000&color=0A66C2&center=true&vCenter=true&width=650&lines=AI+%26+Machine+Learning+Enthusiast;Python+Developer;Full+Stack+Development+Learner;Building+Real-World+AI+Projects;Always+Learning+and+Improving" />
+</p>
+
+<p align="center">
+  <img src="https://komarev.com/ghpvc/?username=STKR123&label=Profile%20Views&color=0A66C2&style=flat" />
 </p>
 
 ---
 
 ## 👨‍💻 About Me
 
-🎓 B.Tech Computer Science Engineering (AI & ML)
+🎓 Pursuing B.Tech in Computer Science Engineering (AI & ML).
 
-💡 Passionate about Artificial Intelligence, Machine Learning and Full Stack Development.
+🏫 Vignan's Institute of Information Technology, Visakhapatnam.
 
-🚀 I enjoy building real-world applications that solve meaningful problems.
+📅 Expected Graduation: 2027.
 
-🌱 Currently learning
-- Machine Learning
-- Deep Learning
-- React
-- Supabase
-- Cloud Technologies
+💡 Passionate about Artificial Intelligence, Machine Learning, and Software Development.
 
-🎯 Goal
-- Become an software engineer
-- Contribute to Open Source
-- Build impactful AI products
+🚀 Interested in developing intelligent applications that solve real-world problems.
+
+🌱 Currently exploring:
+- Machine Learning & Deep Learning
+- Generative AI and AI Agents
+- Python & Backend Development
+- React & Full Stack Development
+- APIs, Databases & Cloud Technologies
+
+🎯 Career Goals:
+- Become a skilled Software Engineer.
+- Build innovative AI-powered applications.
+- Contribute to Open Source Projects.
+- Continuously improve my technical and problem-solving skills.
 
 ---
 
-## 🚀 Tech Stack
+## 🛠️ Technical Skills
 
 ### Programming Languages
 
 <p>
-<img src="https://skillicons.dev/icons?i=python,c" />
+  <img src="https://skillicons.dev/icons?i=python,c" />
 </p>
 
-### Frontend
+### Web Development
 
 <p>
-<img src="https://skillicons.dev/icons?i=html,css,js,git,github" />
+  <img src="https://skillicons.dev/icons?i=html,css,js,react,flask" />
 </p>
 
-### Backend & Database
+### AI, ML & Data Science
 
 <p>
-<img src="https://skillicons.dev/icons?i=supabase,firebase" />
+  <img src="https://skillicons.dev/icons?i=tensorflow,sklearn" />
 </p>
 
-### Tools
+**Libraries & Technologies:**
+- NumPy
+- Pandas
+- Scikit-learn
+- TensorFlow & Keras
+- Generative AI APIs
+
+### Database & Backend
 
 <p>
-<img src="https://skillicons.dev/icons?i=git,github,vscode" />
+  <img src="https://skillicons.dev/icons?i=supabase,firebase,fastapi" />
+</p>
+
+### Tools & Platforms
+
+<p>
+  <img src="https://skillicons.dev/icons?i=git,github,vscode,postman" />
 </p>
 
 ---
 
-# 📂 Featured Projects
+## 💼 Internship Experience
 
-### 🚦 Traffic Rules & Road Safety Website
+### IBM SkillsBuild – Machine Learning Virtual Internship
+**June 2025 – July 2025**
 
-✔ Road Signs
+- Worked on Machine Learning concepts and model development.
+- Performed data preprocessing and feature engineering.
+- Explored Linear Regression and Random Forest algorithms.
+- Developed ML applications using Python and Scikit-learn.
 
-✔ Traffic Signals
+### InternPe – AI/ML Virtual Internship
+**May 2025 – June 2025**
 
-✔ Safety Instructions
-
-✔ Interactive Quiz
-
-✔ Educational Platform
-
----
-
-### 💬 Real-Time Chat Application
-
-✔ Instant Messaging
-
-✔ Responsive UI
-
-✔ Authentication
-
-✔ Modern Web Technologies
+- Explored Artificial Intelligence and Machine Learning concepts.
+- Worked on practical programming and ML tasks.
+- Gained experience in applying technical concepts to projects.
 
 ---
 
-### 🔥 Forest Fire Detection using Deep Learning
+## 🚀 Featured Projects
 
-✔ Image Classification
+### ❤️ HeartCare – AI-Based Heart Disease Prediction System
 
-✔ CNN Model
+- Developed a Machine Learning-based heart disease prediction application.
+- Implemented a Random Forest Classifier.
+- Built the web application using Python and Flask.
+- Integrated Supabase for authentication and prediction history.
+- Integrated Google Gemini API for AI-generated health insights.
+- Used Pandas, NumPy and Scikit-learn for data processing and model development.
 
-✔ TensorFlow & Keras
+**Technologies:** Python, Flask, Machine Learning, Random Forest, Supabase, Gemini API.
 
-✔ Fire Detection System
+### 🤖 Master AI – Multi-Agent AI Assistant
+<em>Currently in development</em>
 
----
+- Building a modular AI assistant with multiple specialized agents.
+- Exploring multiple LLM providers and AI-powered workflows.
+- Developing research, coding, document and website-building capabilities.
+- Working towards a provider-independent AI architecture.
 
-### 📈 Ai Smart interview system
-
-✔ Machine Learning
-
-✔ Supabase
-
-✔ APi
+**Technologies:** Python, FastAPI, LLM APIs, LangChain, RAG.
 
 
----
 
-### 🎯 Level Up Platform
+## 📜 Certifications & Learning
 
-Career guidance platform helping students discover
-
-- Learning Resources
-- Internships
-- Jobs
-- Career Roadmaps
+- InternPe – AI/ML Virtual Internship.
+- FreeAcademy.ai – Prompt Engineering.
 
 ---
 
-# 📊 GitHub Stats
+## 📊 GitHub Statistics
 
 <p align="center">
-
-<img height="170" src="https://github-readme-stats.vercel.app/api?username=Sumanth4411&show_icons=true&theme=tokyonight&hide_border=true"/>
-
-<img height="170" src="https://github-readme-streak-stats.herokuapp.com/?user=Sumanth4411&theme=tokyonight&hide_border=true"/>
-
+  <img height="165" src="https://github-readme-stats.vercel.app/api?username=STKR123&show_icons=true&theme=tokyonight&hide_border=true" />
+  <img height="165" src="https://github-readme-streak-stats.herokuapp.com/?user=STKR123&theme=tokyonight&hide_border=true" />
 </p>
 
 <p align="center">
-
-<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Sumanth4411&layout=compact&theme=tokyonight&hide_border=true"/>
-
+  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=STKR123&layout=compact&theme=tokyonight&hide_border=true" />
 </p>
 
 ---
 
-
----
-
-# 📈 Contribution Graph
+## 📈 Contribution Activity
 
 <p align="center">
-
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=Sumanth4411&theme=tokyo-night"/>
-
+  <img src="https://github-readme-activity-graph.vercel.app/graph?username=STKR123&theme=tokyo-night&hide_border=true" />
 </p>
 
 ---
 
 ## 🌐 Connect With Me
 
-<p align="left">
-
-<a href="https://www.linkedin.com/in/sajjala-s-t-k-4aba702b6/">
-<img src="https://skillicons.dev/icons?i=linkedin" />
-</a>
-
-<a href="https://github.com/STKR123">
-<img src="https://skillicons.dev/icons?i=github" />
-</a>
-
-<a href="https://sumanthai.netlify.app/">
-🌐 Portfolio
-</a>
-
+<p align="center">
+  <a href="https://www.linkedin.com/in/sajjala-s-t-k-4aba702b6/">
+    <img src="https://skillicons.dev/icons?i=linkedin" />
+  </a>
+  &nbsp;
+  <a href="https://github.com/STKR123">
+    <img src="https://skillicons.dev/icons?i=github" />
+  </a>
+  &nbsp;
+  <a href="https://sumanthai.netlify.app/">
+    🌐 Portfolio
+  </a>
 </p>
 
 ---
 
 ## 💻 Coding Profiles
 
-- 💙 CodeChef: https://www.codechef.com/users/sumanth4411
+- 🐙 GitHub: [STKR123](https://github.com/STKR123)
+- 💼 LinkedIn: [Connect with me](https://www.linkedin.com/in/sajjala-s-t-k-4aba702b6/)
 
 ---
 
-## ✨ Quote
-
-> "Code. Learn. Build. Improve. Repeat."
-
----
+## ✨ My Developer Quote
 
 <p align="center">
+  <i>"Code. Learn. Build. Innovate. Repeat."</i>
+</p>
 
-### Thanks for visiting my profile ❤️
-
-⭐ Don't forget to star my repositories if you find them useful!
-
+<p align="center">
+  ⭐ Thanks for visiting my GitHub profile!
+  <br/>
+  Let's connect and build something amazing together.
 </p>
